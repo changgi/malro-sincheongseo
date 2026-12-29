@@ -1,0 +1,528 @@
+{
+ "schema": "benchmark-report.v1",
+ "project": "malro-sincheongseo",
+ "generated_at": "2026-12-29T16:04:40",
+ "meta": {
+  "scenarios": 24,
+  "personas": 6,
+  "styles": 4,
+  "repeat_runs": 7,
+  "identical_across_runs": true,
+  "note": "가상 시나리오 24건 내부 실측 — 실사용자 수 아님. 소요 시간은 TIME_MODEL 가정에 따른 모델값."
+ },
+ "systems": {
+  "before": {
+   "label": "종이 양식 · 받은 말 그대로 적기(형식·대조 점검 없음)",
+   "total_rejections": 156,
+   "mean_rejections": 6.5,
+   "zero_rejection_apps": 0,
+   "zero_rejection_pct": 0.0,
+   "by_reason": {
+    "date_missing": 24,
+    "address_mismatch": 18,
+    "bankbook_missing": 24,
+    "signature_missing": 24,
+    "income_proof_missing": 24,
+    "household_missing": 24,
+    "phone_invalid": 18
+   },
+   "n": 24,
+   "time_sec": 2400,
+   "time_min": 40.0
+  },
+  "after": {
+   "label": "말로 쓰는 신청서 — 말투 정규화 + 반려 사유 7종 사전 점검",
+   "total_rejections": 0,
+   "mean_rejections": 0.0,
+   "zero_rejection_apps": 24,
+   "zero_rejection_pct": 100.0,
+   "by_reason": {
+    "date_missing": 0,
+    "address_mismatch": 0,
+    "bankbook_missing": 0,
+    "signature_missing": 0,
+    "income_proof_missing": 0,
+    "household_missing": 0,
+    "phone_invalid": 0
+   },
+   "n": 24,
+   "time_sec": 360,
+   "time_min": 6.0
+  }
+ },
+ "deltas": {
+  "rejections_removed": 156,
+  "rejection_reduction_pct": 100.0,
+  "zero_rejection_apps_gained": 24,
+  "time_saved_sec": 2040,
+  "time_saved_min": 34.0,
+  "time_reduction_pct": 85.0
+ },
+ "time_model": {
+  "before": [
+   {
+    "label": "7문항 읽고 손글씨 (7 × 120초)",
+    "seconds": 840
+   },
+   {
+    "label": "누락 자가 점검",
+    "seconds": 360
+   },
+   {
+    "label": "평균 반려 보완 왕복 (2회 × 600초)",
+    "seconds": 1200
+   }
+  ],
+  "after": [
+   {
+    "label": "7문항 말하듯 답하기 (7 × 45초)",
+    "seconds": 315
+   },
+   {
+    "label": "사전 점검 확인 · A4 인쇄",
+    "seconds": 45
+   }
+  ],
+  "note": "문항별 초는 가정한 모델값이다(실제 사람을 초시계로 잰 값 아님)."
+ },
+ "rejection_labels": {
+  "date_missing": "날짜 누락",
+  "address_mismatch": "주소 불일치",
+  "bankbook_missing": "통장 사본 없음",
+  "signature_missing": "서명 없음",
+  "income_proof_missing": "소득 증빙 없음",
+  "household_missing": "가족관계 미기재",
+  "phone_invalid": "연락처 형식 오류"
+ },
+ "rejection_codes": [
+  "date_missing",
+  "address_mismatch",
+  "bankbook_missing",
+  "signature_missing",
+  "income_proof_missing",
+  "household_missing",
+  "phone_invalid"
+ ],
+ "scenarios": [
+  {
+   "id": "S01",
+   "persona": "김순자",
+   "style_code": "A",
+   "style": "또박또박 · 숫자 그대로",
+   "before_rejections": [
+    "date_missing",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing"
+   ],
+   "after_rejections": [],
+   "before_count": 5,
+   "after_count": 0
+  },
+  {
+   "id": "S02",
+   "persona": "김순자",
+   "style_code": "B",
+   "style": "한글 수사 · 또박또박",
+   "before_rejections": [
+    "date_missing",
+    "address_mismatch",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing",
+    "phone_invalid"
+   ],
+   "after_rejections": [],
+   "before_count": 7,
+   "after_count": 0
+  },
+  {
+   "id": "S03",
+   "persona": "김순자",
+   "style_code": "C",
+   "style": "사투리 · 군말 섞임",
+   "before_rejections": [
+    "date_missing",
+    "address_mismatch",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing",
+    "phone_invalid"
+   ],
+   "after_rejections": [],
+   "before_count": 7,
+   "after_count": 0
+  },
+  {
+   "id": "S04",
+   "persona": "김순자",
+   "style_code": "D",
+   "style": "더듬더듬 · 되묻기",
+   "before_rejections": [
+    "date_missing",
+    "address_mismatch",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing",
+    "phone_invalid"
+   ],
+   "after_rejections": [],
+   "before_count": 7,
+   "after_count": 0
+  },
+  {
+   "id": "S05",
+   "persona": "박덕수",
+   "style_code": "A",
+   "style": "또박또박 · 숫자 그대로",
+   "before_rejections": [
+    "date_missing",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing"
+   ],
+   "after_rejections": [],
+   "before_count": 5,
+   "after_count": 0
+  },
+  {
+   "id": "S06",
+   "persona": "박덕수",
+   "style_code": "B",
+   "style": "한글 수사 · 또박또박",
+   "before_rejections": [
+    "date_missing",
+    "address_mismatch",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing",
+    "phone_invalid"
+   ],
+   "after_rejections": [],
+   "before_count": 7,
+   "after_count": 0
+  },
+  {
+   "id": "S07",
+   "persona": "박덕수",
+   "style_code": "C",
+   "style": "사투리 · 군말 섞임",
+   "before_rejections": [
+    "date_missing",
+    "address_mismatch",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing",
+    "phone_invalid"
+   ],
+   "after_rejections": [],
+   "before_count": 7,
+   "after_count": 0
+  },
+  {
+   "id": "S08",
+   "persona": "박덕수",
+   "style_code": "D",
+   "style": "더듬더듬 · 되묻기",
+   "before_rejections": [
+    "date_missing",
+    "address_mismatch",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing",
+    "phone_invalid"
+   ],
+   "after_rejections": [],
+   "before_count": 7,
+   "after_count": 0
+  },
+  {
+   "id": "S09",
+   "persona": "이점례",
+   "style_code": "A",
+   "style": "또박또박 · 숫자 그대로",
+   "before_rejections": [
+    "date_missing",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing"
+   ],
+   "after_rejections": [],
+   "before_count": 5,
+   "after_count": 0
+  },
+  {
+   "id": "S10",
+   "persona": "이점례",
+   "style_code": "B",
+   "style": "한글 수사 · 또박또박",
+   "before_rejections": [
+    "date_missing",
+    "address_mismatch",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing",
+    "phone_invalid"
+   ],
+   "after_rejections": [],
+   "before_count": 7,
+   "after_count": 0
+  },
+  {
+   "id": "S11",
+   "persona": "이점례",
+   "style_code": "C",
+   "style": "사투리 · 군말 섞임",
+   "before_rejections": [
+    "date_missing",
+    "address_mismatch",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing",
+    "phone_invalid"
+   ],
+   "after_rejections": [],
+   "before_count": 7,
+   "after_count": 0
+  },
+  {
+   "id": "S12",
+   "persona": "이점례",
+   "style_code": "D",
+   "style": "더듬더듬 · 되묻기",
+   "before_rejections": [
+    "date_missing",
+    "address_mismatch",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing",
+    "phone_invalid"
+   ],
+   "after_rejections": [],
+   "before_count": 7,
+   "after_count": 0
+  },
+  {
+   "id": "S13",
+   "persona": "최영식",
+   "style_code": "A",
+   "style": "또박또박 · 숫자 그대로",
+   "before_rejections": [
+    "date_missing",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing"
+   ],
+   "after_rejections": [],
+   "before_count": 5,
+   "after_count": 0
+  },
+  {
+   "id": "S14",
+   "persona": "최영식",
+   "style_code": "B",
+   "style": "한글 수사 · 또박또박",
+   "before_rejections": [
+    "date_missing",
+    "address_mismatch",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing",
+    "phone_invalid"
+   ],
+   "after_rejections": [],
+   "before_count": 7,
+   "after_count": 0
+  },
+  {
+   "id": "S15",
+   "persona": "최영식",
+   "style_code": "C",
+   "style": "사투리 · 군말 섞임",
+   "before_rejections": [
+    "date_missing",
+    "address_mismatch",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing",
+    "phone_invalid"
+   ],
+   "after_rejections": [],
+   "before_count": 7,
+   "after_count": 0
+  },
+  {
+   "id": "S16",
+   "persona": "최영식",
+   "style_code": "D",
+   "style": "더듬더듬 · 되묻기",
+   "before_rejections": [
+    "date_missing",
+    "address_mismatch",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing",
+    "phone_invalid"
+   ],
+   "after_rejections": [],
+   "before_count": 7,
+   "after_count": 0
+  },
+  {
+   "id": "S17",
+   "persona": "한복순",
+   "style_code": "A",
+   "style": "또박또박 · 숫자 그대로",
+   "before_rejections": [
+    "date_missing",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing"
+   ],
+   "after_rejections": [],
+   "before_count": 5,
+   "after_count": 0
+  },
+  {
+   "id": "S18",
+   "persona": "한복순",
+   "style_code": "B",
+   "style": "한글 수사 · 또박또박",
+   "before_rejections": [
+    "date_missing",
+    "address_mismatch",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing",
+    "phone_invalid"
+   ],
+   "after_rejections": [],
+   "before_count": 7,
+   "after_count": 0
+  },
+  {
+   "id": "S19",
+   "persona": "한복순",
+   "style_code": "C",
+   "style": "사투리 · 군말 섞임",
+   "before_rejections": [
+    "date_missing",
+    "address_mismatch",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing",
+    "phone_invalid"
+   ],
+   "after_rejections": [],
+   "before_count": 7,
+   "after_count": 0
+  },
+  {
+   "id": "S20",
+   "persona": "한복순",
+   "style_code": "D",
+   "style": "더듬더듬 · 되묻기",
+   "before_rejections": [
+    "date_missing",
+    "address_mismatch",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing",
+    "phone_invalid"
+   ],
+   "after_rejections": [],
+   "before_count": 7,
+   "after_count": 0
+  },
+  {
+   "id": "S21",
+   "persona": "윤정자",
+   "style_code": "A",
+   "style": "또박또박 · 숫자 그대로",
+   "before_rejections": [
+    "date_missing",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing"
+   ],
+   "after_rejections": [],
+   "before_count": 5,
+   "after_count": 0
+  },
+  {
+   "id": "S22",
+   "persona": "윤정자",
+   "style_code": "B",
+   "style": "한글 수사 · 또박또박",
+   "before_rejections": [
+    "date_missing",
+    "address_mismatch",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing",
+    "phone_invalid"
+   ],
+   "after_rejections": [],
+   "before_count": 7,
+   "after_count": 0
+  },
+  {
+   "id": "S23",
+   "persona": "윤정자",
+   "style_code": "C",
+   "style": "사투리 · 군말 섞임",
+   "before_rejections": [
+    "date_missing",
+    "address_mismatch",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing",
+    "phone_invalid"
+   ],
+   "after_rejections": [],
+   "before_count": 7,
+   "after_count": 0
+  },
+  {
+   "id": "S24",
+   "persona": "윤정자",
+   "style_code": "D",
+   "style": "더듬더듬 · 되묻기",
+   "before_rejections": [
+    "date_missing",
+    "address_mismatch",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing",
+    "phone_invalid"
+   ],
+   "after_rejections": [],
+   "before_count": 7,
+   "after_count": 0
+  }
+ ]
+}

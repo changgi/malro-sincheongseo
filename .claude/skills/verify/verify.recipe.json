@@ -1,0 +1,52 @@
+{
+  "schema": "verify-recipe.v1",
+  "project": "malro-sincheongseo",
+  "stack": "static",
+  "build": [
+    "python3 -m py_compile scripts/engine_py.py scripts/build_scenarios.py scripts/benchmark.py scripts/verify_doc_sync.py scripts/make_og.py scripts/check_http.py tests/test_engine.py tests/e2e_ui.py tests/ui_audit.py"
+  ],
+  "launch": {
+    "command": "python3 -m http.server 8801 --bind 127.0.0.1",
+    "port": 8801,
+    "health_url": "http://127.0.0.1:8801/index.html",
+    "ready_timeout_s": 20
+  },
+  "checks": [
+    {
+      "name": "index-200",
+      "command": "python3 scripts/check_http.py http://127.0.0.1:8801/ 200",
+      "expect": { "exit_code": 0, "contains": "HTTP 200" }
+    },
+    {
+      "name": "engine-js-200",
+      "command": "python3 scripts/check_http.py http://127.0.0.1:8801/src/engine.js 200",
+      "expect": { "exit_code": 0, "contains": "HTTP 200" }
+    },
+    {
+      "name": "scenarios-24",
+      "command": "python3 scripts/check_http.py http://127.0.0.1:8801/data/scenarios.json count 24",
+      "expect": { "exit_code": 0, "contains": "count 24" }
+    },
+    {
+      "name": "unit-tests",
+      "command": "python3 -m unittest discover -s tests -p test_*.py",
+      "expect": { "exit_code": 0, "contains": "OK" }
+    },
+    {
+      "name": "benchmark-gate",
+      "command": "python3 scripts/benchmark.py --gate --no-write",
+      "expect": { "exit_code": 0, "contains": "게이트 6/6" }
+    },
+    {
+      "name": "doc-sync",
+      "command": "python3 scripts/verify_doc_sync.py --gate",
+      "expect": { "exit_code": 0, "contains": "어긋남 0" }
+    }
+  ],
+  "budgets": {
+    "ready_ms": 1500,
+    "ci_p90_minutes": 10
+  },
+  "timeout_s": 300,
+  "skip_policy": "fail"
+}

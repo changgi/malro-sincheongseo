@@ -1,0 +1,278 @@
+{
+ "version": "ui-craft-local.v1",
+ "target": "http://127.0.0.1:8801/",
+ "score": 100.0,
+ "grade": "A+",
+ "passed": 27,
+ "total": 27,
+ "checks": [
+  {
+   "key": "http_200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "key": "single_h1",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "key": "has_footer",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "key": "lang_ko",
+   "ok": true,
+   "detail": "ko"
+  },
+  {
+   "key": "viewport_meta",
+   "ok": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "key": "title_len",
+   "ok": true,
+   "detail": "39자"
+  },
+  {
+   "key": "description",
+   "ok": true,
+   "detail": "100자"
+  },
+  {
+   "key": "theme_color",
+   "ok": true,
+   "detail": "#1f3a32"
+  },
+  {
+   "key": "og_image",
+   "ok": true,
+   "detail": "https://changgi.github.io/malro-sincheongseo/docs/screenshot"
+  },
+  {
+   "key": "twitter_card",
+   "ok": true,
+   "detail": "summary_large_image"
+  },
+  {
+   "key": "favicon",
+   "ok": true,
+   "detail": "True"
+  },
+  {
+   "key": "skip_link",
+   "ok": true,
+   "detail": "True"
+  },
+  {
+   "key": "img_alt",
+   "ok": true,
+   "detail": "0 img"
+  },
+  {
+   "key": "prefers_reduced_motion",
+   "ok": true,
+   "detail": "있음"
+  },
+  {
+   "key": "focus_visible",
+   "ok": true,
+   "detail": "있음"
+  },
+  {
+   "key": "no_transition_all",
+   "ok": true,
+   "detail": "없음"
+  },
+  {
+   "key": "touch_action",
+   "ok": true,
+   "detail": "manipulation"
+  },
+  {
+   "key": "print_rule",
+   "ok": true,
+   "detail": "True"
+  },
+  {
+   "key": "contrast_aa",
+   "ok": true,
+   "detail": "최저 6.95:1 · 4.5 미만 0개 "
+  },
+  {
+   "key": "base_font_18",
+   "ok": true,
+   "detail": "18px"
+  },
+  {
+   "key": "question_font_20",
+   "ok": true,
+   "detail": "21.44px"
+  },
+  {
+   "key": "input_font_20",
+   "ok": true,
+   "detail": "20.48px"
+  },
+  {
+   "key": "button_font_18",
+   "ok": true,
+   "detail": "20px"
+  },
+  {
+   "key": "touch_44",
+   "ok": true,
+   "detail": "0건"
+  },
+  {
+   "key": "overflow_390",
+   "ok": true,
+   "detail": "390/390"
+  },
+  {
+   "key": "overflow_375",
+   "ok": true,
+   "detail": "375/375"
+  },
+  {
+   "key": "overflow_320",
+   "ok": true,
+   "detail": "320/320"
+  }
+ ],
+ "contrast_rows": [
+  {
+   "sel": "h1",
+   "ratio": 14.56,
+   "fontSize": 48
+  },
+  {
+   "sel": ".lead",
+   "ratio": 7.79,
+   "fontSize": 18.56
+  },
+  {
+   "sel": ".persona p",
+   "ratio": 7.85,
+   "fontSize": 16.8
+  },
+  {
+   "sel": ".stat-label",
+   "ratio": 8.18,
+   "fontSize": 13.6
+  },
+  {
+   "sel": ".stat-foot",
+   "ratio": 8.18,
+   "fontSize": 13.12
+  },
+  {
+   "sel": ".eyebrow",
+   "ratio": 10.91,
+   "fontSize": 13.76
+  },
+  {
+   "sel": ".q label",
+   "ratio": 15.31,
+   "fontSize": 21.44
+  },
+  {
+   "sel": ".q-help",
+   "ratio": 8.18,
+   "fontSize": 14.72
+  },
+  {
+   "sel": ".q-preview",
+   "ratio": 7.2,
+   "fontSize": 15.2
+  },
+  {
+   "sel": ".btn-primary",
+   "ratio": 11.5,
+   "fontSize": 18
+  },
+  {
+   "sel": ".btn-ghost",
+   "ratio": 11.5,
+   "fontSize": 18
+  },
+  {
+   "sel": ".toggle",
+   "ratio": 9.56,
+   "fontSize": 17.28
+  },
+  {
+   "sel": ".status",
+   "ratio": 6.95,
+   "fontSize": 15.2
+  },
+  {
+   "sel": ".official dt",
+   "ratio": 8.18,
+   "fontSize": 14.4
+  },
+  {
+   "sel": ".precheck-list .name",
+   "ratio": 15.31,
+   "fontSize": 18
+  },
+  {
+   "sel": ".sheet-fields dd",
+   "ratio": 16.7,
+   "fontSize": 17.28
+  },
+  {
+   "sel": ".sheet-kicker",
+   "ratio": 8.32,
+   "fontSize": 12.8
+  },
+  {
+   "sel": ".sheet-foot",
+   "ratio": 8.32,
+   "fontSize": 12.8
+  },
+  {
+   "sel": ".site-head nav a",
+   "ratio": 11.5,
+   "fontSize": 15.68
+  },
+  {
+   "sel": "caption",
+   "ratio": 8.18,
+   "fontSize": 14.72
+  },
+  {
+   "sel": "thead th",
+   "ratio": 11.5,
+   "fontSize": 15.68
+  },
+  {
+   "sel": "tbody td",
+   "ratio": 15.31,
+   "fontSize": 15.68
+  },
+  {
+   "sel": ".bench-note",
+   "ratio": 7.79,
+   "fontSize": 14.4
+  },
+  {
+   "sel": ".site-foot p",
+   "ratio": 6.95,
+   "fontSize": 14.4
+  },
+  {
+   "sel": ".banner",
+   "ratio": 9.56,
+   "fontSize": 18.4
+  }
+ ],
+ "font_sizes": {
+  "body": 18,
+  "qLabel": 21.44,
+  "input": 20.48,
+  "btn": 20
+ }
+}

@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>세 번 반려되던 어르신 신청서, 40분을 6분으로 — 말로 쓰는 신청서</title>
+<meta name="description" content="78세 김순자 할머니가 말하듯 답하면 신청서 초안이 채워지고, 반려 사유 7종을 접수 전에 점검한다. 가상 시나리오 24건에서 반려 사유 156건 → 0건, 작성 40분 → 6분.">
+<meta name="theme-color" content="#1f3a32">
+<meta property="og:type" content="website">
+<meta property="og:title" content="세 번 반려되던 어르신 신청서, 40분을 6분으로 — 말로 쓰는 신청서">
+<meta property="og:description" content="말하듯 답하면 신청서 초안이 되고, 반려 사유 7종을 접수 전에 잡는다. 24건 시나리오 반려 156건 → 0건.">
+<meta property="og:url" content="https://changgi.github.io/malro-sincheongseo/">
+<meta property="og:image" content="https://changgi.github.io/malro-sincheongseo/docs/screenshots/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f3a32'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23fbf6ec'%3E말%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+<header class="site-head">
+  <a class="brand" href="#top" aria-label="맨 위로">말로 쓰는 신청서</a>
+  <nav aria-label="쪽 내 이동">
+    <a href="#demo">데모</a>
+    <a href="#bench">실측표</a>
+    <a href="#made">만든 과정</a>
+    <a href="#limits">한계</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="h1-title">
+    <p class="eyebrow">AI 불씨 타산지석 1호 · 복지 신청서 도우미</p>
+    <h1 id="h1-title">세 번 반려되던 어르신 신청서, 40분을 6분으로 — 말로 쓰는 신청서</h1>
+    <p class="lead">큰 글씨 일곱 문항에 말하듯 답하면 신청서 초안이 채워지고, 창구가 되돌려 보내는 반려 사유 일곱 가지를 접수 전에 미리 잡습니다.</p>
+
+    <div class="hero-grid">
+      <article class="persona" aria-label="한 사람의 하루 한 장면">
+        <p class="persona-tag">한 사람의 하루</p>
+        <p class="persona-name">김순자 할머니 · 78세 · 경기 성남 수정구</p>
+        <p>혼자 사시고, 복지 신청서를 세 번이나 반려받았습니다.</p>
+        <p>글씨는 작고, 말은 되는데 서류가 자꾸 빠집니다. 말하듯 답하면, 빠진 칸을 미리 잡아 주는 초안이 됩니다.</p>
+        <p class="persona-note">김순자 할머니는 이 저장소의 가상 인물입니다.</p>
+      </article>
+
+      <div class="stats" aria-label="전과 후 숫자">
+        <div class="stat">
+          <span class="stat-label">작성 시간</span>
+          <span class="stat-value"><s>40분</s> → <strong>6분</strong></span>
+          <span class="stat-foot">가상 24건 시간 모델</span>
+        </div>
+        <div class="stat">
+          <span class="stat-label">반려 사유</span>
+          <span class="stat-value"><s>156건</s> → <strong>0건</strong></span>
+          <span class="stat-foot">24건 시나리오 합계</span>
+        </div>
+        <div class="stat">
+          <span class="stat-label">반려 0건 통과</span>
+          <span class="stat-value"><s>0/24</s> → <strong>24/24</strong></span>
+          <span class="stat-foot">가상 시나리오 내부 실측</span>
+        </div>
+      </div>
+    </div>
+    <p class="hero-cta"><a class="btn btn-primary" href="#demo">직접 만져보기</a> <a class="btn btn-ghost" href="#bench">실측표 보기</a></p>
+  </section>
+
+  <section class="demo" id="demo" aria-labelledby="demo-title">
+    <h2 id="demo-title">직접 만져보기 — 말하듯 답하면 초안이 됩니다</h2>
+    <p class="section-lead">아래에서 어르신 말투 예시를 고르면 일곱 문항이 채워집니다. 그대로 <strong>초안 만들기</strong>를 눌러 보세요. 칸을 지우거나 확인 버튼을 꺼 보면 빠진 칸과 반려 사유가 바로 드러납니다.</p>
+
+    <div class="toolbar">
+      <label for="scenario-select">어르신 말투 예시 고르기 (24건 · 가상)</label>
+      <div class="toolbar-row">
+        <select id="scenario-select" aria-describedby="demo-status"></select>
+        <button type="button" class="btn btn-secondary" id="btn-load">이 말투 불러오기</button>
+      </div>
+      <p class="status" id="demo-status" role="status">불러오는 중…</p>
+    </div>
+
+    <div class="official" aria-label="등본 기준 정보">
+      <p class="official-title">등본 기준 (가상) — 주소 대조에만 씁니다</p>
+      <dl>
+        <div><dt>성명</dt><dd id="off-name">—</dd></div>
+        <div><dt>생년월일</dt><dd id="off-birth">—</dd></div>
+        <div class="wide"><dt>등본 주소</dt><dd id="off-address">—</dd></div>
+      </dl>
+    </div>
+
+    <form id="form" novalidate autocomplete="off">
+      <fieldset class="questions">
+        <legend>일곱 문항 — 큰 글씨로, 말하듯 적어 주세요</legend>
+
+        <div class="q" data-q="name_birth">
+          <span class="q-num" aria-hidden="true">1</span>
+          <label for="q-namebirth">성함과 생년월일이 어떻게 되세요?</label>
+          <p class="q-help">예: 김순자요, 사십팔 년 삼월 십구일 생이요</p>
+          <textarea id="q-namebirth" rows="2" spellcheck="false"></textarea>
+        </div>
+
+        <div class="q" data-q="address">
+          <span class="q-num" aria-hidden="true">2</span>
+          <label for="q-address">지금 사시는 곳은 어디세요?</label>
+          <p class="q-help">동·번길·동·호까지 말씀하시면 등본 주소와 맞춰 봅니다.</p>
+          <textarea id="q-address" rows="2" spellcheck="false"></textarea>
+        </div>
+
+        <div class="q" data-q="phone">
+          <span class="q-num" aria-hidden="true">3</span>
+          <label for="q-phone">연락받으실 전화번호를 말해 주세요</label>
+          <p class="q-help">숫자를 하나씩 읽어도 됩니다. 예: 공일공 이오사칠 일팔삼육</p>
+          <input id="q-phone" type="text" inputmode="tel" spellcheck="false">
+        </div>
+
+        <div class="q" data-q="household">
+          <span class="q-num" aria-hidden="true">4</span>
+          <label for="q-household">같이 사는 가족은 누구세요?</label>
+          <p class="q-help">예: 혼자 살아요 / 아들이랑 같이 살아요</p>
+          <textarea id="q-household" rows="2" spellcheck="false"></textarea>
+        </div>
+
+        <div class="q" data-q="income">
+          <span class="q-num" aria-hidden="true">5</span>
+          <label for="q-income">한 달에 들어오는 돈은 얼마쯤 되세요?</label>
+          <p class="q-help">예: 한 달에 오십사만 원 나와요 / 소득 없어요</p>
+          <input id="q-income" type="text" spellcheck="false">
+        </div>
+
+        <div class="q" data-q="bank">
+          <span class="q-num" aria-hidden="true">6</span>
+          <label for="q-bank">돈을 받을 통장은 어느 은행이세요?</label>
+          <p class="q-help">예: 농협 통장이요 계좌는 삼오이 일오팔 …</p>
+          <textarea id="q-bank" rows="2" spellcheck="false"></textarea>
+        </div>
+
+        <div class="q q-wide" data-q="checks">
+          <span class="q-num" aria-hidden="true">7</span>
+          <h3 id="q7-title">오늘 날짜로 접수합니다 — 챙긴 것을 눌러 주세요</h3>
+          <p class="q-help">신청일은 <strong id="today-label">2026-12-29</strong>로 자동으로 들어갑니다(데모 기준일).</p>
+          <div class="toggles" role="group" aria-labelledby="q7-title">
+            <button type="button" class="toggle" id="att-bankbook" role="switch" aria-checked="false"><span class="toggle-box" aria-hidden="true"></span>통장 사본 챙겼어요</button>
+            <button type="button" class="toggle" id="att-income" role="switch" aria-checked="false"><span class="toggle-box" aria-hidden="true"></span>소득 증빙 챙겼어요</button>
+            <button type="button" class="toggle" id="att-signature" role="switch" aria-checked="false"><span class="toggle-box" aria-hidden="true"></span>서명(도장) 받았어요</button>
+          </div>
+        </div>
+      </fieldset>
+
+      <div class="actions">
+        <button type="button" class="btn btn-primary btn-big" id="btn-draft">초안 만들기</button>
+        <button type="button" class="btn btn-ghost" id="btn-example">이 예시로 되돌리기</button>
+        <button type="button" class="btn btn-ghost" id="btn-print" disabled>A4로 인쇄</button>
+      </div>
+    </form>
+
+    <div id="draft-result" class="result" hidden>
+      <p class="banner" id="draft-banner" role="status"></p>
+
+      <div class="result-grid">
+        <section class="sheet-wrap" aria-labelledby="sheet-title">
+          <h3 id="sheet-title" class="sub">신청서 초안 <span class="sheet-tag">A4 인쇄용</span></h3>
+          <div class="sheet" id="print-area" aria-label="신청서 초안">
+            <p class="sheet-kicker">복지 신청서 (가상 양식)</p>
+            <h4 class="sheet-title">기초생활보장 생계급여 신청서 — 초안</h4>
+            <dl class="sheet-fields" id="sheet-fields"></dl>
+            <p class="sheet-sign" id="sheet-sign">신청인 서명: <span id="sheet-sign-mark">(미서명)</span></p>
+            <p class="sheet-foot">위 내용은 말로 답한 것을 정리한 초안입니다. 접수 전 담당자 확인을 받으세요.</p>
+          </div>
+        </section>
+
+        <section class="precheck" aria-labelledby="precheck-title">
+          <h3 id="precheck-title" class="sub">반려 사유 7종 사전 점검</h3>
+          <ol class="precheck-list" id="precheck-list"></ol>
+        </section>
+      </div>
+    </div>
+  </section>
+
+  <section class="bench" id="bench" aria-labelledby="bench-title">
+    <h2 id="bench-title">실측표 — 가상 응답 24건, 7회 반복</h2>
+    <p class="section-lead">어르신 6명 × 말투 4종(숫자 그대로·한글 수사·사투리·더듬더듬)의 24건을 <code>scripts/benchmark.py</code>로 돌린 결과입니다. <strong>내부 시나리오 실측이며 실사용자 수가 아닙니다.</strong></p>
+
+    <div class="table-wrap">
+      <table>
+        <caption>before(종이 양식) vs after(앱 로직)</caption>
+        <thead>
+          <tr><th scope="col">시스템</th><th scope="col">반려 사유 총계</th><th scope="col">건당</th><th scope="col">반려 0건 통과</th><th scope="col">소요</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">종이 양식 · 받은 말 그대로 적기</th><td>156건</td><td>6.5</td><td>0/24</td><td>40.0분</td></tr>
+          <tr class="after"><th scope="row">말로 쓰는 신청서 (앱 로직)</th><td>0건</td><td>0.0</td><td>24/24</td><td>6.0분</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <caption>반려 사유별 (before → after)</caption>
+        <thead><tr><th scope="col">반려 사유</th><th scope="col">before</th><th scope="col">after</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">날짜 누락</th><td>24</td><td>0</td></tr>
+          <tr><th scope="row">주소 불일치</th><td>18</td><td>0</td></tr>
+          <tr><th scope="row">통장 사본 없음</th><td>24</td><td>0</td></tr>
+          <tr><th scope="row">서명 없음</th><td>24</td><td>0</td></tr>
+          <tr><th scope="row">소득 증빙 없음</th><td>24</td><td>0</td></tr>
+          <tr><th scope="row">가족관계 미기재</th><td>24</td><td>0</td></tr>
+          <tr><th scope="row">연락처 형식 오류</th><td>18</td><td>0</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="bench-note">반려 사유 100.0% 감소 · 시간 34.0분 절약(85.0% 단축). 소요 시간은 문항별 동작 초를 가정한 시간 모델(40.0분 = 손글씨 14분 + 자가 점검 6분 + 반려 보완 왕복 2회 20분, 6.0분 = 7문항 × 45초 + 확인·인쇄 45초)입니다. 실제 사람을 초시계로 잰 값이 아닙니다. 자세한 수치는 <a href="BENCHMARK_REPORT.md">BENCHMARK_REPORT.md</a>.</p>
+  </section>
+
+  <section class="made" id="made" aria-labelledby="made-title">
+    <h2 id="made-title">만든 과정 — AI와 대화해 만든</h2>
+    <p>「AI 불씨」 본선에서 떨어진 뒤, 심사위원이 3초 만에 그릴 수 있는 ‘누구의 어떤 하루’부터 다시 세웠습니다. 처음엔 "신청서 자동 작성"이라는 기능 이름이 전부였고, 실제로는 김순자 할머니가 쓴 글씨를 읽는 문제부터 시작해야 했습니다. 어르신 말투를 숫자 그대로·한글 수사·사투리·더듬더듬 네 가지로 나눠 24건을 만들고, 파이썬 엔진으로 돌려 보니 “천구백사십팔 년 삼월 십구일” 같은 생년월일이 빈칸으로 남았습니다. ‘일월’의 ‘일’을 날짜로 잘못 읽던 규칙을 고치고, ‘통장이고’의 ‘이’가 계좌번호 2로 섞이던 버그를 잡았습니다. 그렇게 24건 모두에서 반려 사유 0건이 나올 때까지 규칙을 고쳤고, 같은 규칙을 브라우저 자바스크립트에 한 번 더 옮겨 두 엔진의 출력이 24건에서 모두 같은지 자동으로 대조합니다.</p>
+  </section>
+
+  <section class="limits" id="limits" aria-labelledby="limits-title">
+    <h2 id="limits-title">한계 · 면책</h2>
+    <p>이 페이지는 <strong>가상 시나리오</strong>로 만든 시범 도구입니다. 인물·주소·연락처·계좌·소득은 모두 지어낸 값이며 실제 어르신이나 실제 신청 데이터가 아닙니다. 24건의 수치는 내부 시나리오 실측이고 실사용자 수가 아니며, 소요 시간 40분 → 6분은 문항별 초를 가정한 모델값입니다. 실제 기관 양식·자격 요건·제출 서류는 지자체마다 다르므로, 이 초안은 접수 전 담당 사회복지사나 주민센터의 확인을 받아야 합니다. 신청·제출·결제는 하지 않으며, 입력한 내용은 서버로 보내지 않고 브라우저 안에서만 처리됩니다.</p>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <p>말로 쓰는 신청서 · AI 불씨 타산지석 1호 · MIT 라이선스 · <a href="https://github.com/changgi/malro-sincheongseo">github.com/changgi/malro-sincheongseo</a></p>
+  <p>가상 시나리오 내부 실측 · 실사용자 수 아님 · 법률·복지 자문 아님</p>
+</footer>
+
+<noscript><p class="noscript">이 데모는 자바스크립트가 필요합니다. 실측표와 설명은 그대로 읽을 수 있습니다.</p></noscript>
+<script src="src/engine.js"></script>
+<script src="src/app.js"></script>
+</body>
+</html>

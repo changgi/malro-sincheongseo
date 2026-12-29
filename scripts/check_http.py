@@ -1,0 +1,37 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""check_http.py — verify.recipe.json 의 확인 명령(셸 없이 실행) 용도.
+
+    python3 scripts/check_http.py <url> 200
+    python3 scripts/check_http.py <url> count 24
+"""
+from __future__ import annotations
+
+import json
+import sys
+import urllib.request
+
+
+def main() -> int:
+    if len(sys.argv) < 3:
+        print("usage: check_http.py <url> <200|count> [n]")
+        return 2
+    url, mode = sys.argv[1], sys.argv[2]
+    if mode == "200":
+        with urllib.request.urlopen(url, timeout=5) as r:
+            code = r.status
+        print(f"HTTP {code}")
+        return 0 if code == 200 else 1
+    if mode == "count":
+        want = int(sys.argv[3])
+        with urllib.request.urlopen(url, timeout=5) as r:
+            data = json.loads(r.read().decode("utf-8"))
+        got = data["meta"]["count"]
+        print(f"count {got}")
+        return 0 if got == want else 1
+    print("unknown mode", mode)
+    return 2
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

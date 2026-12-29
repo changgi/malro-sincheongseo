@@ -1,0 +1,105 @@
+{
+  "schema": "verify-report.v1",
+  "project": "/workspace/repos/malro-sincheongseo",
+  "name": "malro-sincheongseo",
+  "stack": "static",
+  "started_at": "2026-12-29T16:09:10",
+  "build": [
+    {
+      "command": "python3 -m py_compile scripts/engine_py.py scripts/build_scenarios.py scripts/benchmark.py scripts/verify_doc_sync.py scripts/make_og.py scripts/check_http.py tests/test_engine.py tests/e2e_ui.py tests/ui_audit.py",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "seconds": 0.037,
+      "timed_out": false,
+      "ok": true
+    }
+  ],
+  "launch": {
+    "command": "python3 -m http.server 8801 --bind 127.0.0.1",
+    "health_url": "http://127.0.0.1:8801/index.html",
+    "ready": true,
+    "ready_ms": 208,
+    "last_error": null
+  },
+  "checks": [
+    {
+      "command": "python3 scripts/check_http.py http://127.0.0.1:8801/ 200",
+      "exit_code": 0,
+      "stdout": "HTTP 200\n",
+      "stderr": "",
+      "seconds": 0.05,
+      "timed_out": false,
+      "name": "index-200",
+      "ok": true,
+      "why": "ok"
+    },
+    {
+      "command": "python3 scripts/check_http.py http://127.0.0.1:8801/src/engine.js 200",
+      "exit_code": 0,
+      "stdout": "HTTP 200\n",
+      "stderr": "",
+      "seconds": 0.041,
+      "timed_out": false,
+      "name": "engine-js-200",
+      "ok": true,
+      "why": "ok"
+    },
+    {
+      "command": "python3 scripts/check_http.py http://127.0.0.1:8801/data/scenarios.json count 24",
+      "exit_code": 0,
+      "stdout": "count 24\n",
+      "stderr": "",
+      "seconds": 0.039,
+      "timed_out": false,
+      "name": "scenarios-24",
+      "ok": true,
+      "why": "ok"
+    },
+    {
+      "command": "python3 -m unittest discover -s tests -p test_*.py",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "...............\n----------------------------------------------------------------------\nRan 15 tests in 0.006s\n\nOK\n",
+      "seconds": 0.044,
+      "timed_out": false,
+      "name": "unit-tests",
+      "ok": true,
+      "why": "ok"
+    },
+    {
+      "command": "python3 scripts/benchmark.py --gate --no-write",
+      "exit_code": 0,
+      "stdout": "\n시나리오 24건 · 7회 반복 · 동일 True\n시스템                                              반려 총계     건당     0건 통과       소요\n종이 양식 · 받은 말 그대로 적기(형식·대조 점검 없음)                   156    6.5      0/24    40.0분\n말로 쓰는 신청서 — 말투 정규화 + 반려 사유 7종 사전 점검                  0    0.0     24/24     6.0분\n\n반려 사유별 (before → after)\n  날짜 누락         24 → 0\n  주소 불일치        18 → 0\n  통장 사본 없음      24 → 0\n  서명 없음         24 → 0\n  소득 증빙 없음      24 → 0\n  가족관계 미기재      24 → 0\n  연락처 형식 오류     18 → 0\n\n반려 사유 100.0% 감소 · 시간 34.0분 절약 (85.0% 단축)\n※ 가상 시나리오 내부 실측, 실사용자 수 아님. 시간은 TIME_MODEL 가정 모델값.\nPASS  시나리오 24건 — 24건\nPASS  after 반려 사유 0건 — 0건\nPASS  after 24/24 반려 0건 — 24/24\nPASS  before 반려 사유 > 0 — 156건\nPASS  7회 반복 동일 — True\nPASS  시간 40.0 → 6.0분 — 40.0 → 6.0분\n게이트 6/6 · PASS\n",
+      "stderr": "",
+      "seconds": 0.035,
+      "timed_out": false,
+      "name": "benchmark-gate",
+      "ok": true,
+      "why": "ok"
+    },
+    {
+      "command": "python3 scripts/verify_doc_sync.py --gate",
+      "exit_code": 0,
+      "stdout": "어긋남 0\n",
+      "stderr": "",
+      "seconds": 0.022,
+      "timed_out": false,
+      "name": "doc-sync",
+      "ok": true,
+      "why": "ok"
+    }
+  ],
+  "budgets": {
+    "ready_ms": {
+      "limit": 1500,
+      "measured": 208,
+      "ok": true
+    }
+  },
+  "unmeasured_budgets": [
+    "ci_p90_minutes"
+  ],
+  "verdict": "PASS",
+  "seconds": 0.48
+}

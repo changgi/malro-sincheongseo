@@ -1,0 +1,1193 @@
+{
+ "meta": {
+  "title": "말로 쓰는 신청서 — 가상 응답 시나리오 24건",
+  "note": "인물·주소·연락처·계좌·소득은 모두 가상 샘플이다. 실제 어르신·실제 신청 데이터가 아니다.",
+  "today": "2026-12-29",
+  "count": 24,
+  "personas": 6,
+  "styles": [
+   {
+    "code": "A",
+    "label": "또박또박 · 숫자 그대로"
+   },
+   {
+    "code": "B",
+    "label": "한글 수사 · 또박또박"
+   },
+   {
+    "code": "C",
+    "label": "사투리 · 군말 섞임"
+   },
+   {
+    "code": "D",
+    "label": "더듬더듬 · 되묻기"
+   }
+  ]
+ },
+ "scenarios": [
+  {
+   "id": "S01",
+   "persona": "김순자",
+   "age": 78,
+   "region": "성남 수정구",
+   "style_code": "A",
+   "style": "또박또박 · 숫자 그대로",
+   "speech": {
+    "name_birth": "김순자요, 1948년 3월 19일 생이에요",
+    "address": "경기도 성남시 수정구 산성대로123번길 4, 101동 202호",
+    "phone": "010-2547-1836",
+    "household": "혼자 살아요",
+    "income": "한 달에 540,000원 나와요",
+    "bank": "농협 통장이고 계좌는 352158274901이에요"
+   },
+   "official": {
+    "name": "김순자",
+    "birth": "1948-03-19",
+    "address": "경기도 성남시 수정구 산성대로123번길 4, 101동 202호",
+    "phone": "010-2547-1836",
+    "household": "본인 1인 가구",
+    "income": "540,000원",
+    "bank": "NH농협은행 352158274901"
+   },
+   "attachments": {
+    "bankbook": true,
+    "income_proof": true,
+    "signature": true
+   },
+   "expected": {
+    "name": "김순자",
+    "birth": "1948-03-19",
+    "address": "경기도 성남시 수정구 산성대로123번길 4 101동 202호",
+    "phone": "010-2547-1836",
+    "household": "본인 1인 가구",
+    "income": "540,000원",
+    "bank": "NH농협은행 352158274901",
+    "apply_date": "2026-12-29"
+   },
+   "baseline_rejections": [
+    "date_missing",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing"
+   ]
+  },
+  {
+   "id": "S02",
+   "persona": "김순자",
+   "age": 78,
+   "region": "성남 수정구",
+   "style_code": "B",
+   "style": "한글 수사 · 또박또박",
+   "speech": {
+    "name_birth": "김순자요, 천구백사십팔 년 삼월 십구일 생이요",
+    "address": "경기도 성남시 수정구 산성대로백이십삼번길 사 백일동 이백이호",
+    "phone": "영일영 이오사칠 일팔삼육이요",
+    "household": "혼자 살아요",
+    "income": "한 달에 오십사만 원 나와요",
+    "bank": "농협 통장이요 계좌는 삼오이 일오팔 이칠사 구영일이요"
+   },
+   "official": {
+    "name": "김순자",
+    "birth": "1948-03-19",
+    "address": "경기도 성남시 수정구 산성대로123번길 4, 101동 202호",
+    "phone": "010-2547-1836",
+    "household": "본인 1인 가구",
+    "income": "540,000원",
+    "bank": "NH농협은행 352158274901"
+   },
+   "attachments": {
+    "bankbook": true,
+    "income_proof": true,
+    "signature": true
+   },
+   "expected": {
+    "name": "김순자",
+    "birth": "1948-03-19",
+    "address": "경기도 성남시 수정구 산성대로123번길 4 101동 202호",
+    "phone": "010-2547-1836",
+    "household": "본인 1인 가구",
+    "income": "540,000원",
+    "bank": "NH농협은행 352158274901",
+    "apply_date": "2026-12-29"
+   },
+   "baseline_rejections": [
+    "date_missing",
+    "address_mismatch",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing",
+    "phone_invalid"
+   ]
+  },
+  {
+   "id": "S03",
+   "persona": "김순자",
+   "age": 78,
+   "region": "성남 수정구",
+   "style_code": "C",
+   "style": "사투리 · 군말 섞임",
+   "speech": {
+    "name_birth": "아따 저는 김순자요, 천구백사십팔 년 삼월 십구일 생이라예요",
+    "address": "아따 거기는 경기도 성남시 수정구 산성대로백이십삼번길 사 백일동 이백이호 아이가",
+    "phone": "번호는 영일영 이오사칠 일팔삼육 라고 적었어요",
+    "household": "혼자 살아요 아이가",
+    "income": "한 달에 오십사만 원 나온다 아이가",
+    "bank": "농협 통장이고 계좌는 삼오이 일오팔 이칠사 구영일 라고 써 놨어요"
+   },
+   "official": {
+    "name": "김순자",
+    "birth": "1948-03-19",
+    "address": "경기도 성남시 수정구 산성대로123번길 4, 101동 202호",
+    "phone": "010-2547-1836",
+    "household": "본인 1인 가구",
+    "income": "540,000원",
+    "bank": "NH농협은행 352158274901"
+   },
+   "attachments": {
+    "bankbook": true,
+    "income_proof": true,
+    "signature": true
+   },
+   "expected": {
+    "name": "김순자",
+    "birth": "1948-03-19",
+    "address": "경기도 성남시 수정구 산성대로123번길 4 101동 202호",
+    "phone": "010-2547-1836",
+    "household": "본인 1인 가구",
+    "income": "540,000원",
+    "bank": "NH농협은행 352158274901",
+    "apply_date": "2026-12-29"
+   },
+   "baseline_rejections": [
+    "date_missing",
+    "address_mismatch",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing",
+    "phone_invalid"
+   ]
+  },
+  {
+   "id": "S04",
+   "persona": "김순자",
+   "age": 78,
+   "region": "성남 수정구",
+   "style_code": "D",
+   "style": "더듬더듬 · 되묻기",
+   "speech": {
+    "name_birth": "어… 저기, 김순자요. 천구백사십팔 년… 삼월 십구일 생이에요",
+    "address": "어… 경기도 성남시 수정구 산성대로백이십삼번길 사 백일동 이백이호요.",
+    "phone": "어… 영일영…이오사칠…일팔삼육",
+    "household": "어… 혼자 살아요",
+    "income": "어… 한 달에… 오십사만 원… 나와요",
+    "bank": "어… 농협… 통장이요, 계좌는… 삼오이…일오팔…이칠사…구영일요"
+   },
+   "official": {
+    "name": "김순자",
+    "birth": "1948-03-19",
+    "address": "경기도 성남시 수정구 산성대로123번길 4, 101동 202호",
+    "phone": "010-2547-1836",
+    "household": "본인 1인 가구",
+    "income": "540,000원",
+    "bank": "NH농협은행 352158274901"
+   },
+   "attachments": {
+    "bankbook": true,
+    "income_proof": true,
+    "signature": true
+   },
+   "expected": {
+    "name": "김순자",
+    "birth": "1948-03-19",
+    "address": "경기도 성남시 수정구 산성대로123번길 4 101동 202호",
+    "phone": "010-2547-1836",
+    "household": "본인 1인 가구",
+    "income": "540,000원",
+    "bank": "NH농협은행 352158274901",
+    "apply_date": "2026-12-29"
+   },
+   "baseline_rejections": [
+    "date_missing",
+    "address_mismatch",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing",
+    "phone_invalid"
+   ]
+  },
+  {
+   "id": "S05",
+   "persona": "박덕수",
+   "age": 81,
+   "region": "밀양",
+   "style_code": "A",
+   "style": "또박또박 · 숫자 그대로",
+   "speech": {
+    "name_birth": "박덕수요, 1945년 10월 2일 생이에요",
+    "address": "경상남도 밀양시 밀양대로1784길 21, 305동 1104호",
+    "phone": "010-4117-8256",
+    "household": "부인이랑 둘이요",
+    "income": "한 달에 1,120,000원 나와요",
+    "bank": "국민은행 통장이고 계좌는 41250361784이에요"
+   },
+   "official": {
+    "name": "박덕수",
+    "birth": "1945-10-02",
+    "address": "경상남도 밀양시 밀양대로1784길 21, 305동 1104호",
+    "phone": "010-4117-8256",
+    "household": "배우자 포함 2인 가구",
+    "income": "1,120,000원",
+    "bank": "KB국민은행 41250361784"
+   },
+   "attachments": {
+    "bankbook": true,
+    "income_proof": true,
+    "signature": true
+   },
+   "expected": {
+    "name": "박덕수",
+    "birth": "1945-10-02",
+    "address": "경상남도 밀양시 밀양대로1784길 21 305동 1104호",
+    "phone": "010-4117-8256",
+    "household": "배우자 포함 2인 가구",
+    "income": "1,120,000원",
+    "bank": "KB국민은행 41250361784",
+    "apply_date": "2026-12-29"
+   },
+   "baseline_rejections": [
+    "date_missing",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing"
+   ]
+  },
+  {
+   "id": "S06",
+   "persona": "박덕수",
+   "age": 81,
+   "region": "밀양",
+   "style_code": "B",
+   "style": "한글 수사 · 또박또박",
+   "speech": {
+    "name_birth": "박덕수요, 천구백사십오 년 십월 이일 생이요",
+    "address": "경상남도 밀양시 밀양대로천칠백팔십사길 이십일 삼백오동 천백사호",
+    "phone": "영일영 사일일칠 팔이오육이요",
+    "household": "부인이랑 둘이요",
+    "income": "한 달에 백십이만 원 나와요",
+    "bank": "국민은행 통장이요 계좌는 사일이 오영삼 육일칠 팔사이요"
+   },
+   "official": {
+    "name": "박덕수",
+    "birth": "1945-10-02",
+    "address": "경상남도 밀양시 밀양대로1784길 21, 305동 1104호",
+    "phone": "010-4117-8256",
+    "household": "배우자 포함 2인 가구",
+    "income": "1,120,000원",
+    "bank": "KB국민은행 41250361784"
+   },
+   "attachments": {
+    "bankbook": true,
+    "income_proof": true,
+    "signature": true
+   },
+   "expected": {
+    "name": "박덕수",
+    "birth": "1945-10-02",
+    "address": "경상남도 밀양시 밀양대로1784길 21 305동 1104호",
+    "phone": "010-4117-8256",
+    "household": "배우자 포함 2인 가구",
+    "income": "1,120,000원",
+    "bank": "KB국민은행 41250361784",
+    "apply_date": "2026-12-29"
+   },
+   "baseline_rejections": [
+    "date_missing",
+    "address_mismatch",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing",
+    "phone_invalid"
+   ]
+  },
+  {
+   "id": "S07",
+   "persona": "박덕수",
+   "age": 81,
+   "region": "밀양",
+   "style_code": "C",
+   "style": "사투리 · 군말 섞임",
+   "speech": {
+    "name_birth": "아따 저는 박덕수요, 천구백사십오 년 십월 이일 생이라예요",
+    "address": "아따 거기는 경상남도 밀양시 밀양대로천칠백팔십사길 이십일 삼백오동 천백사호 아이가",
+    "phone": "번호는 영일영 사일일칠 팔이오육 라고 적었어요",
+    "household": "부인이랑 둘이요 아이가",
+    "income": "한 달에 백십이만 원 나온다 아이가",
+    "bank": "국민은행 통장이고 계좌는 사일이 오영삼 육일칠 팔사 라고 써 놨어요"
+   },
+   "official": {
+    "name": "박덕수",
+    "birth": "1945-10-02",
+    "address": "경상남도 밀양시 밀양대로1784길 21, 305동 1104호",
+    "phone": "010-4117-8256",
+    "household": "배우자 포함 2인 가구",
+    "income": "1,120,000원",
+    "bank": "KB국민은행 41250361784"
+   },
+   "attachments": {
+    "bankbook": true,
+    "income_proof": true,
+    "signature": true
+   },
+   "expected": {
+    "name": "박덕수",
+    "birth": "1945-10-02",
+    "address": "경상남도 밀양시 밀양대로1784길 21 305동 1104호",
+    "phone": "010-4117-8256",
+    "household": "배우자 포함 2인 가구",
+    "income": "1,120,000원",
+    "bank": "KB국민은행 41250361784",
+    "apply_date": "2026-12-29"
+   },
+   "baseline_rejections": [
+    "date_missing",
+    "address_mismatch",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing",
+    "phone_invalid"
+   ]
+  },
+  {
+   "id": "S08",
+   "persona": "박덕수",
+   "age": 81,
+   "region": "밀양",
+   "style_code": "D",
+   "style": "더듬더듬 · 되묻기",
+   "speech": {
+    "name_birth": "어… 저기, 박덕수요. 천구백사십오 년… 십월 이일 생이에요",
+    "address": "어… 경상남도 밀양시 밀양대로천칠백팔십사길 이십일 삼백오동 천백사호요.",
+    "phone": "어… 영일영…사일일칠…팔이오육",
+    "household": "어… 부인이랑 둘이요",
+    "income": "어… 한 달에… 백십이만 원… 나와요",
+    "bank": "어… 국민은행… 통장이요, 계좌는… 사일이…오영삼…육일칠…팔사요"
+   },
+   "official": {
+    "name": "박덕수",
+    "birth": "1945-10-02",
+    "address": "경상남도 밀양시 밀양대로1784길 21, 305동 1104호",
+    "phone": "010-4117-8256",
+    "household": "배우자 포함 2인 가구",
+    "income": "1,120,000원",
+    "bank": "KB국민은행 41250361784"
+   },
+   "attachments": {
+    "bankbook": true,
+    "income_proof": true,
+    "signature": true
+   },
+   "expected": {
+    "name": "박덕수",
+    "birth": "1945-10-02",
+    "address": "경상남도 밀양시 밀양대로1784길 21 305동 1104호",
+    "phone": "010-4117-8256",
+    "household": "배우자 포함 2인 가구",
+    "income": "1,120,000원",
+    "bank": "KB국민은행 41250361784",
+    "apply_date": "2026-12-29"
+   },
+   "baseline_rejections": [
+    "date_missing",
+    "address_mismatch",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing",
+    "phone_invalid"
+   ]
+  },
+  {
+   "id": "S09",
+   "persona": "이점례",
+   "age": 76,
+   "region": "담양",
+   "style_code": "A",
+   "style": "또박또박 · 숫자 그대로",
+   "speech": {
+    "name_birth": "이점례요, 1950년 6월 15일 생이에요",
+    "address": "전라남도 담양군 담양읍 지침6길 8, 2층 201호",
+    "phone": "010-7382-4905",
+    "household": "딸이랑 같이 살아요",
+    "income": "한 달에 480,000원 나와요",
+    "bank": "신한은행 통장이고 계좌는 110482759306이에요"
+   },
+   "official": {
+    "name": "이점례",
+    "birth": "1950-06-15",
+    "address": "전라남도 담양군 담양읍 지침6길 8, 2층 201호",
+    "phone": "010-7382-4905",
+    "household": "자녀 포함 2인 가구",
+    "income": "480,000원",
+    "bank": "신한은행 110482759306"
+   },
+   "attachments": {
+    "bankbook": true,
+    "income_proof": true,
+    "signature": true
+   },
+   "expected": {
+    "name": "이점례",
+    "birth": "1950-06-15",
+    "address": "전라남도 담양군 담양읍 지침6길 8 2층 201호",
+    "phone": "010-7382-4905",
+    "household": "자녀 포함 2인 가구",
+    "income": "480,000원",
+    "bank": "신한은행 110482759306",
+    "apply_date": "2026-12-29"
+   },
+   "baseline_rejections": [
+    "date_missing",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing"
+   ]
+  },
+  {
+   "id": "S10",
+   "persona": "이점례",
+   "age": 76,
+   "region": "담양",
+   "style_code": "B",
+   "style": "한글 수사 · 또박또박",
+   "speech": {
+    "name_birth": "이점례요, 천구백오십 년 육월 십오일 생이요",
+    "address": "전라남도 담양군 담양읍 지침육길 팔 이층 이백일호",
+    "phone": "영일영 칠삼팔이 사구영오이요",
+    "household": "딸이랑 같이 살아요",
+    "income": "한 달에 사십팔만 원 나와요",
+    "bank": "신한은행 통장이요 계좌는 일일영 사팔이 칠오구 삼영육이요"
+   },
+   "official": {
+    "name": "이점례",
+    "birth": "1950-06-15",
+    "address": "전라남도 담양군 담양읍 지침6길 8, 2층 201호",
+    "phone": "010-7382-4905",
+    "household": "자녀 포함 2인 가구",
+    "income": "480,000원",
+    "bank": "신한은행 110482759306"
+   },
+   "attachments": {
+    "bankbook": true,
+    "income_proof": true,
+    "signature": true
+   },
+   "expected": {
+    "name": "이점례",
+    "birth": "1950-06-15",
+    "address": "전라남도 담양군 담양읍 지침6길 8 2층 201호",
+    "phone": "010-7382-4905",
+    "household": "자녀 포함 2인 가구",
+    "income": "480,000원",
+    "bank": "신한은행 110482759306",
+    "apply_date": "2026-12-29"
+   },
+   "baseline_rejections": [
+    "date_missing",
+    "address_mismatch",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing",
+    "phone_invalid"
+   ]
+  },
+  {
+   "id": "S11",
+   "persona": "이점례",
+   "age": 76,
+   "region": "담양",
+   "style_code": "C",
+   "style": "사투리 · 군말 섞임",
+   "speech": {
+    "name_birth": "아따 저는 이점례요, 천구백오십 년 육월 십오일 생이라예요",
+    "address": "아따 거기는 전라남도 담양군 담양읍 지침육길 팔 이층 이백일호 아이가",
+    "phone": "번호는 영일영 칠삼팔이 사구영오 라고 적었어요",
+    "household": "딸이랑 같이 살아요 아이가",
+    "income": "한 달에 사십팔만 원 나온다 아이가",
+    "bank": "신한은행 통장이고 계좌는 일일영 사팔이 칠오구 삼영육 라고 써 놨어요"
+   },
+   "official": {
+    "name": "이점례",
+    "birth": "1950-06-15",
+    "address": "전라남도 담양군 담양읍 지침6길 8, 2층 201호",
+    "phone": "010-7382-4905",
+    "household": "자녀 포함 2인 가구",
+    "income": "480,000원",
+    "bank": "신한은행 110482759306"
+   },
+   "attachments": {
+    "bankbook": true,
+    "income_proof": true,
+    "signature": true
+   },
+   "expected": {
+    "name": "이점례",
+    "birth": "1950-06-15",
+    "address": "전라남도 담양군 담양읍 지침6길 8 2층 201호",
+    "phone": "010-7382-4905",
+    "household": "자녀 포함 2인 가구",
+    "income": "480,000원",
+    "bank": "신한은행 110482759306",
+    "apply_date": "2026-12-29"
+   },
+   "baseline_rejections": [
+    "date_missing",
+    "address_mismatch",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing",
+    "phone_invalid"
+   ]
+  },
+  {
+   "id": "S12",
+   "persona": "이점례",
+   "age": 76,
+   "region": "담양",
+   "style_code": "D",
+   "style": "더듬더듬 · 되묻기",
+   "speech": {
+    "name_birth": "어… 저기, 이점례요. 천구백오십 년… 육월 십오일 생이에요",
+    "address": "어… 전라남도 담양군 담양읍 지침육길 팔 이층 이백일호요.",
+    "phone": "어… 영일영…칠삼팔이…사구영오",
+    "household": "어… 딸이랑 같이 살아요",
+    "income": "어… 한 달에… 사십팔만 원… 나와요",
+    "bank": "어… 신한은행… 통장이요, 계좌는… 일일영…사팔이…칠오구…삼영육요"
+   },
+   "official": {
+    "name": "이점례",
+    "birth": "1950-06-15",
+    "address": "전라남도 담양군 담양읍 지침6길 8, 2층 201호",
+    "phone": "010-7382-4905",
+    "household": "자녀 포함 2인 가구",
+    "income": "480,000원",
+    "bank": "신한은행 110482759306"
+   },
+   "attachments": {
+    "bankbook": true,
+    "income_proof": true,
+    "signature": true
+   },
+   "expected": {
+    "name": "이점례",
+    "birth": "1950-06-15",
+    "address": "전라남도 담양군 담양읍 지침6길 8 2층 201호",
+    "phone": "010-7382-4905",
+    "household": "자녀 포함 2인 가구",
+    "income": "480,000원",
+    "bank": "신한은행 110482759306",
+    "apply_date": "2026-12-29"
+   },
+   "baseline_rejections": [
+    "date_missing",
+    "address_mismatch",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing",
+    "phone_invalid"
+   ]
+  },
+  {
+   "id": "S13",
+   "persona": "최영식",
+   "age": 83,
+   "region": "충주",
+   "style_code": "A",
+   "style": "또박또박 · 숫자 그대로",
+   "speech": {
+    "name_birth": "최영식요, 1943년 1월 27일 생이에요",
+    "address": "충청북도 충주시 중앙로 145, 3층",
+    "phone": "010-5928-3147",
+    "household": "아내하고 단둘이요",
+    "income": "한 달에 320,000원 나와요",
+    "bank": "우체국 통장이고 계좌는 20431768925이에요"
+   },
+   "official": {
+    "name": "최영식",
+    "birth": "1943-01-27",
+    "address": "충청북도 충주시 중앙로 145, 3층",
+    "phone": "010-5928-3147",
+    "household": "배우자 포함 2인 가구",
+    "income": "320,000원",
+    "bank": "우체국 20431768925"
+   },
+   "attachments": {
+    "bankbook": true,
+    "income_proof": true,
+    "signature": true
+   },
+   "expected": {
+    "name": "최영식",
+    "birth": "1943-01-27",
+    "address": "충청북도 충주시 중앙로 145 3층",
+    "phone": "010-5928-3147",
+    "household": "배우자 포함 2인 가구",
+    "income": "320,000원",
+    "bank": "우체국 20431768925",
+    "apply_date": "2026-12-29"
+   },
+   "baseline_rejections": [
+    "date_missing",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing"
+   ]
+  },
+  {
+   "id": "S14",
+   "persona": "최영식",
+   "age": 83,
+   "region": "충주",
+   "style_code": "B",
+   "style": "한글 수사 · 또박또박",
+   "speech": {
+    "name_birth": "최영식요, 천구백사십삼 년 일월 이십칠일 생이요",
+    "address": "충청북도 충주시 중앙로 백사십오 삼층",
+    "phone": "영일영 오구이팔 삼일사칠이요",
+    "household": "아내하고 단둘이요",
+    "income": "한 달에 삼십이만 원 나와요",
+    "bank": "우체국 통장이요 계좌는 이영사 삼일칠 육팔구 이오이요"
+   },
+   "official": {
+    "name": "최영식",
+    "birth": "1943-01-27",
+    "address": "충청북도 충주시 중앙로 145, 3층",
+    "phone": "010-5928-3147",
+    "household": "배우자 포함 2인 가구",
+    "income": "320,000원",
+    "bank": "우체국 20431768925"
+   },
+   "attachments": {
+    "bankbook": true,
+    "income_proof": true,
+    "signature": true
+   },
+   "expected": {
+    "name": "최영식",
+    "birth": "1943-01-27",
+    "address": "충청북도 충주시 중앙로 145 3층",
+    "phone": "010-5928-3147",
+    "household": "배우자 포함 2인 가구",
+    "income": "320,000원",
+    "bank": "우체국 20431768925",
+    "apply_date": "2026-12-29"
+   },
+   "baseline_rejections": [
+    "date_missing",
+    "address_mismatch",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing",
+    "phone_invalid"
+   ]
+  },
+  {
+   "id": "S15",
+   "persona": "최영식",
+   "age": 83,
+   "region": "충주",
+   "style_code": "C",
+   "style": "사투리 · 군말 섞임",
+   "speech": {
+    "name_birth": "아따 저는 최영식요, 천구백사십삼 년 일월 이십칠일 생이라예요",
+    "address": "아따 거기는 충청북도 충주시 중앙로 백사십오 삼층 아이가",
+    "phone": "번호는 영일영 오구이팔 삼일사칠 라고 적었어요",
+    "household": "아내하고 단둘이요 아이가",
+    "income": "한 달에 삼십이만 원 나온다 아이가",
+    "bank": "우체국 통장이고 계좌는 이영사 삼일칠 육팔구 이오 라고 써 놨어요"
+   },
+   "official": {
+    "name": "최영식",
+    "birth": "1943-01-27",
+    "address": "충청북도 충주시 중앙로 145, 3층",
+    "phone": "010-5928-3147",
+    "household": "배우자 포함 2인 가구",
+    "income": "320,000원",
+    "bank": "우체국 20431768925"
+   },
+   "attachments": {
+    "bankbook": true,
+    "income_proof": true,
+    "signature": true
+   },
+   "expected": {
+    "name": "최영식",
+    "birth": "1943-01-27",
+    "address": "충청북도 충주시 중앙로 145 3층",
+    "phone": "010-5928-3147",
+    "household": "배우자 포함 2인 가구",
+    "income": "320,000원",
+    "bank": "우체국 20431768925",
+    "apply_date": "2026-12-29"
+   },
+   "baseline_rejections": [
+    "date_missing",
+    "address_mismatch",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing",
+    "phone_invalid"
+   ]
+  },
+  {
+   "id": "S16",
+   "persona": "최영식",
+   "age": 83,
+   "region": "충주",
+   "style_code": "D",
+   "style": "더듬더듬 · 되묻기",
+   "speech": {
+    "name_birth": "어… 저기, 최영식요. 천구백사십삼 년… 일월 이십칠일 생이에요",
+    "address": "어… 충청북도 충주시 중앙로 백사십오 삼층요.",
+    "phone": "어… 영일영…오구이팔…삼일사칠",
+    "household": "어… 아내하고 단둘이요",
+    "income": "어… 한 달에… 삼십이만 원… 나와요",
+    "bank": "어… 우체국… 통장이요, 계좌는… 이영사…삼일칠…육팔구…이오요"
+   },
+   "official": {
+    "name": "최영식",
+    "birth": "1943-01-27",
+    "address": "충청북도 충주시 중앙로 145, 3층",
+    "phone": "010-5928-3147",
+    "household": "배우자 포함 2인 가구",
+    "income": "320,000원",
+    "bank": "우체국 20431768925"
+   },
+   "attachments": {
+    "bankbook": true,
+    "income_proof": true,
+    "signature": true
+   },
+   "expected": {
+    "name": "최영식",
+    "birth": "1943-01-27",
+    "address": "충청북도 충주시 중앙로 145 3층",
+    "phone": "010-5928-3147",
+    "household": "배우자 포함 2인 가구",
+    "income": "320,000원",
+    "bank": "우체국 20431768925",
+    "apply_date": "2026-12-29"
+   },
+   "baseline_rejections": [
+    "date_missing",
+    "address_mismatch",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing",
+    "phone_invalid"
+   ]
+  },
+  {
+   "id": "S17",
+   "persona": "한복순",
+   "age": 79,
+   "region": "서울 노원구",
+   "style_code": "A",
+   "style": "또박또박 · 숫자 그대로",
+   "speech": {
+    "name_birth": "한복순요, 1947년 8월 9일 생이에요",
+    "address": "서울특별시 노원구 동일로227길 12, 405동 903호",
+    "phone": "010-3651-7284",
+    "household": "아들 내외랑 손자까지 넷이요",
+    "income": "한 달에 2,050,000원 나와요",
+    "bank": "농협 통장이고 계좌는 302917546281이에요"
+   },
+   "official": {
+    "name": "한복순",
+    "birth": "1947-08-09",
+    "address": "서울특별시 노원구 동일로227길 12, 405동 903호",
+    "phone": "010-3651-7284",
+    "household": "자녀·손자녀 포함 4인 가구",
+    "income": "2,050,000원",
+    "bank": "NH농협은행 302917546281"
+   },
+   "attachments": {
+    "bankbook": true,
+    "income_proof": true,
+    "signature": true
+   },
+   "expected": {
+    "name": "한복순",
+    "birth": "1947-08-09",
+    "address": "서울특별시 노원구 동일로227길 12 405동 903호",
+    "phone": "010-3651-7284",
+    "household": "자녀·손자녀 포함 4인 가구",
+    "income": "2,050,000원",
+    "bank": "NH농협은행 302917546281",
+    "apply_date": "2026-12-29"
+   },
+   "baseline_rejections": [
+    "date_missing",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing"
+   ]
+  },
+  {
+   "id": "S18",
+   "persona": "한복순",
+   "age": 79,
+   "region": "서울 노원구",
+   "style_code": "B",
+   "style": "한글 수사 · 또박또박",
+   "speech": {
+    "name_birth": "한복순요, 천구백사십칠 년 팔월 구일 생이요",
+    "address": "서울특별시 노원구 동일로이백이십칠길 십이 사백오동 구백삼호",
+    "phone": "영일영 삼육오일 칠이팔사이요",
+    "household": "아들 내외랑 손자까지 넷이요",
+    "income": "한 달에 이백오만 원 나와요",
+    "bank": "농협 통장이요 계좌는 삼영이 구일칠 오사육 이팔일이요"
+   },
+   "official": {
+    "name": "한복순",
+    "birth": "1947-08-09",
+    "address": "서울특별시 노원구 동일로227길 12, 405동 903호",
+    "phone": "010-3651-7284",
+    "household": "자녀·손자녀 포함 4인 가구",
+    "income": "2,050,000원",
+    "bank": "NH농협은행 302917546281"
+   },
+   "attachments": {
+    "bankbook": true,
+    "income_proof": true,
+    "signature": true
+   },
+   "expected": {
+    "name": "한복순",
+    "birth": "1947-08-09",
+    "address": "서울특별시 노원구 동일로227길 12 405동 903호",
+    "phone": "010-3651-7284",
+    "household": "자녀·손자녀 포함 4인 가구",
+    "income": "2,050,000원",
+    "bank": "NH농협은행 302917546281",
+    "apply_date": "2026-12-29"
+   },
+   "baseline_rejections": [
+    "date_missing",
+    "address_mismatch",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing",
+    "phone_invalid"
+   ]
+  },
+  {
+   "id": "S19",
+   "persona": "한복순",
+   "age": 79,
+   "region": "서울 노원구",
+   "style_code": "C",
+   "style": "사투리 · 군말 섞임",
+   "speech": {
+    "name_birth": "아따 저는 한복순요, 천구백사십칠 년 팔월 구일 생이라예요",
+    "address": "아따 거기는 서울특별시 노원구 동일로이백이십칠길 십이 사백오동 구백삼호 아이가",
+    "phone": "번호는 영일영 삼육오일 칠이팔사 라고 적었어요",
+    "household": "아들 내외랑 손자까지 넷이요 아이가",
+    "income": "한 달에 이백오만 원 나온다 아이가",
+    "bank": "농협 통장이고 계좌는 삼영이 구일칠 오사육 이팔일 라고 써 놨어요"
+   },
+   "official": {
+    "name": "한복순",
+    "birth": "1947-08-09",
+    "address": "서울특별시 노원구 동일로227길 12, 405동 903호",
+    "phone": "010-3651-7284",
+    "household": "자녀·손자녀 포함 4인 가구",
+    "income": "2,050,000원",
+    "bank": "NH농협은행 302917546281"
+   },
+   "attachments": {
+    "bankbook": true,
+    "income_proof": true,
+    "signature": true
+   },
+   "expected": {
+    "name": "한복순",
+    "birth": "1947-08-09",
+    "address": "서울특별시 노원구 동일로227길 12 405동 903호",
+    "phone": "010-3651-7284",
+    "household": "자녀·손자녀 포함 4인 가구",
+    "income": "2,050,000원",
+    "bank": "NH농협은행 302917546281",
+    "apply_date": "2026-12-29"
+   },
+   "baseline_rejections": [
+    "date_missing",
+    "address_mismatch",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing",
+    "phone_invalid"
+   ]
+  },
+  {
+   "id": "S20",
+   "persona": "한복순",
+   "age": 79,
+   "region": "서울 노원구",
+   "style_code": "D",
+   "style": "더듬더듬 · 되묻기",
+   "speech": {
+    "name_birth": "어… 저기, 한복순요. 천구백사십칠 년… 팔월 구일 생이에요",
+    "address": "어… 서울특별시 노원구 동일로이백이십칠길 십이 사백오동 구백삼호요.",
+    "phone": "어… 영일영…삼육오일…칠이팔사",
+    "household": "어… 아들 내외랑 손자까지 넷이요",
+    "income": "어… 한 달에… 이백오만 원… 나와요",
+    "bank": "어… 농협… 통장이요, 계좌는… 삼영이…구일칠…오사육…이팔일요"
+   },
+   "official": {
+    "name": "한복순",
+    "birth": "1947-08-09",
+    "address": "서울특별시 노원구 동일로227길 12, 405동 903호",
+    "phone": "010-3651-7284",
+    "household": "자녀·손자녀 포함 4인 가구",
+    "income": "2,050,000원",
+    "bank": "NH농협은행 302917546281"
+   },
+   "attachments": {
+    "bankbook": true,
+    "income_proof": true,
+    "signature": true
+   },
+   "expected": {
+    "name": "한복순",
+    "birth": "1947-08-09",
+    "address": "서울특별시 노원구 동일로227길 12 405동 903호",
+    "phone": "010-3651-7284",
+    "household": "자녀·손자녀 포함 4인 가구",
+    "income": "2,050,000원",
+    "bank": "NH농협은행 302917546281",
+    "apply_date": "2026-12-29"
+   },
+   "baseline_rejections": [
+    "date_missing",
+    "address_mismatch",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing",
+    "phone_invalid"
+   ]
+  },
+  {
+   "id": "S21",
+   "persona": "윤정자",
+   "age": 80,
+   "region": "부산 해운대구",
+   "style_code": "A",
+   "style": "또박또박 · 숫자 그대로",
+   "speech": {
+    "name_birth": "윤정자요, 1946년 11월 30일 생이에요",
+    "address": "부산광역시 해운대구 좌동순환로 68, 108동 1502호",
+    "phone": "010-8743-6152",
+    "household": "혼자 산다",
+    "income": "소득 없어요",
+    "bank": "기업은행 통장이고 계좌는 55308472196이에요"
+   },
+   "official": {
+    "name": "윤정자",
+    "birth": "1946-11-30",
+    "address": "부산광역시 해운대구 좌동순환로 68, 108동 1502호",
+    "phone": "010-8743-6152",
+    "household": "본인 1인 가구",
+    "income": "0원",
+    "bank": "IBK기업은행 55308472196"
+   },
+   "attachments": {
+    "bankbook": true,
+    "income_proof": true,
+    "signature": true
+   },
+   "expected": {
+    "name": "윤정자",
+    "birth": "1946-11-30",
+    "address": "부산광역시 해운대구 좌동순환로 68 108동 1502호",
+    "phone": "010-8743-6152",
+    "household": "본인 1인 가구",
+    "income": "0원",
+    "bank": "IBK기업은행 55308472196",
+    "apply_date": "2026-12-29"
+   },
+   "baseline_rejections": [
+    "date_missing",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing"
+   ]
+  },
+  {
+   "id": "S22",
+   "persona": "윤정자",
+   "age": 80,
+   "region": "부산 해운대구",
+   "style_code": "B",
+   "style": "한글 수사 · 또박또박",
+   "speech": {
+    "name_birth": "윤정자요, 천구백사십육 년 십일월 삼십일 생이요",
+    "address": "부산광역시 해운대구 좌동순환로 육십팔 백팔동 천오백이호",
+    "phone": "영일영 팔칠사삼 육일오이이요",
+    "household": "혼자 산다",
+    "income": "소득 없어요",
+    "bank": "기업은행 통장이요 계좌는 오오삼 영팔사 칠이일 구육이요"
+   },
+   "official": {
+    "name": "윤정자",
+    "birth": "1946-11-30",
+    "address": "부산광역시 해운대구 좌동순환로 68, 108동 1502호",
+    "phone": "010-8743-6152",
+    "household": "본인 1인 가구",
+    "income": "0원",
+    "bank": "IBK기업은행 55308472196"
+   },
+   "attachments": {
+    "bankbook": true,
+    "income_proof": true,
+    "signature": true
+   },
+   "expected": {
+    "name": "윤정자",
+    "birth": "1946-11-30",
+    "address": "부산광역시 해운대구 좌동순환로 68 108동 1502호",
+    "phone": "010-8743-6152",
+    "household": "본인 1인 가구",
+    "income": "0원",
+    "bank": "IBK기업은행 55308472196",
+    "apply_date": "2026-12-29"
+   },
+   "baseline_rejections": [
+    "date_missing",
+    "address_mismatch",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing",
+    "phone_invalid"
+   ]
+  },
+  {
+   "id": "S23",
+   "persona": "윤정자",
+   "age": 80,
+   "region": "부산 해운대구",
+   "style_code": "C",
+   "style": "사투리 · 군말 섞임",
+   "speech": {
+    "name_birth": "아따 저는 윤정자요, 천구백사십육 년 십일월 삼십일 생이라예요",
+    "address": "아따 거기는 부산광역시 해운대구 좌동순환로 육십팔 백팔동 천오백이호 아이가",
+    "phone": "번호는 영일영 팔칠사삼 육일오이 라고 적었어요",
+    "household": "혼자 산다 아이가",
+    "income": "소득 없어요 아이가",
+    "bank": "기업은행 통장이고 계좌는 오오삼 영팔사 칠이일 구육 라고 써 놨어요"
+   },
+   "official": {
+    "name": "윤정자",
+    "birth": "1946-11-30",
+    "address": "부산광역시 해운대구 좌동순환로 68, 108동 1502호",
+    "phone": "010-8743-6152",
+    "household": "본인 1인 가구",
+    "income": "0원",
+    "bank": "IBK기업은행 55308472196"
+   },
+   "attachments": {
+    "bankbook": true,
+    "income_proof": true,
+    "signature": true
+   },
+   "expected": {
+    "name": "윤정자",
+    "birth": "1946-11-30",
+    "address": "부산광역시 해운대구 좌동순환로 68 108동 1502호",
+    "phone": "010-8743-6152",
+    "household": "본인 1인 가구",
+    "income": "0원",
+    "bank": "IBK기업은행 55308472196",
+    "apply_date": "2026-12-29"
+   },
+   "baseline_rejections": [
+    "date_missing",
+    "address_mismatch",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing",
+    "phone_invalid"
+   ]
+  },
+  {
+   "id": "S24",
+   "persona": "윤정자",
+   "age": 80,
+   "region": "부산 해운대구",
+   "style_code": "D",
+   "style": "더듬더듬 · 되묻기",
+   "speech": {
+    "name_birth": "어… 저기, 윤정자요. 천구백사십육 년… 십일월 삼십일 생이에요",
+    "address": "어… 부산광역시 해운대구 좌동순환로 육십팔 백팔동 천오백이호요.",
+    "phone": "어… 영일영…팔칠사삼…육일오이",
+    "household": "어… 혼자 산다",
+    "income": "어… 소득 없어요",
+    "bank": "어… 기업은행… 통장이요, 계좌는… 오오삼…영팔사…칠이일…구육요"
+   },
+   "official": {
+    "name": "윤정자",
+    "birth": "1946-11-30",
+    "address": "부산광역시 해운대구 좌동순환로 68, 108동 1502호",
+    "phone": "010-8743-6152",
+    "household": "본인 1인 가구",
+    "income": "0원",
+    "bank": "IBK기업은행 55308472196"
+   },
+   "attachments": {
+    "bankbook": true,
+    "income_proof": true,
+    "signature": true
+   },
+   "expected": {
+    "name": "윤정자",
+    "birth": "1946-11-30",
+    "address": "부산광역시 해운대구 좌동순환로 68 108동 1502호",
+    "phone": "010-8743-6152",
+    "household": "본인 1인 가구",
+    "income": "0원",
+    "bank": "IBK기업은행 55308472196",
+    "apply_date": "2026-12-29"
+   },
+   "baseline_rejections": [
+    "date_missing",
+    "address_mismatch",
+    "bankbook_missing",
+    "signature_missing",
+    "income_proof_missing",
+    "household_missing",
+    "phone_invalid"
+   ]
+  }
+ ]
+}

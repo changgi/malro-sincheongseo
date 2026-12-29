@@ -1,0 +1,122 @@
+{
+ "passed": 23,
+ "total": 23,
+ "all_ok": true,
+ "results": [
+  {
+   "ok": true,
+   "name": "h1 하나",
+   "detail": "1"
+  },
+  {
+   "ok": true,
+   "name": "시나리오 24개 목록",
+   "detail": "24"
+  },
+  {
+   "ok": true,
+   "name": "제목 일치",
+   "detail": "세 번 반려되던 어르신 신청서, 40분을 6분으로 — "
+  },
+  {
+   "ok": true,
+   "name": "JS ↔ Python 엔진 24건 일치",
+   "detail": "24/24"
+  },
+  {
+   "ok": true,
+   "name": "S01 초안 반려 사유 0건",
+   "detail": "반려 사유 0건 · 빠진 칸 0곳 — 이대로 접수할 수 있어요."
+  },
+  {
+   "ok": true,
+   "name": "점검 7개 통과",
+   "detail": "7"
+  },
+  {
+   "ok": true,
+   "name": "초안에 정규화 값",
+   "detail": "통장·연락처"
+  },
+  {
+   "ok": true,
+   "name": "통장 사본 끔 → 반려 1건",
+   "detail": "빠진 칸 0곳 · 반려 사유 1건 — 빨간 칸을 채우거나 다시 물어보세요."
+  },
+  {
+   "ok": true,
+   "name": "실패 사유 이름",
+   "detail": "통장 사본 없음"
+  },
+  {
+   "ok": true,
+   "name": "주소 비움 → 빠진 칸 강조",
+   "detail": "missing=1 · 빠진 칸 1곳 · 반려 사유 2건 — 빨간 칸을 채우거나 다시 물어보세요."
+  },
+  {
+   "ok": true,
+   "name": "S02 한글 수사 말투 0건",
+   "detail": "반려 사유 0건 · 빠진 칸 0곳 — 이대로 접수할 수 있어요."
+  },
+  {
+   "ok": true,
+   "name": "S24 더듬더듬 말투 0건",
+   "detail": "반려 사유 0건 · 빠진 칸 0곳 — 이대로 접수할 수 있어요."
+  },
+  {
+   "ok": true,
+   "name": "A4 인쇄 단추 활성",
+   "detail": "enabled"
+  },
+  {
+   "ok": true,
+   "name": "@media print 규칙 존재",
+   "detail": "True"
+  },
+  {
+   "ok": true,
+   "name": "390px 가로 넘침 0",
+   "detail": "scrollWidth=390 clientWidth=390"
+  },
+  {
+   "ok": true,
+   "name": "390px 터치 대상 44px 이상",
+   "detail": "0건"
+  },
+  {
+   "ok": true,
+   "name": "390px 문항 글씨 20px 이상",
+   "detail": "21.44px"
+  },
+  {
+   "ok": true,
+   "name": "390px 페이지 오류 0",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "375px 가로 넘침 0",
+   "detail": "scrollWidth=375 clientWidth=375"
+  },
+  {
+   "ok": true,
+   "name": "375px 터치 대상 44px 이상",
+   "detail": "0건"
+  },
+  {
+   "ok": true,
+   "name": "375px 문항 글씨 20px 이상",
+   "detail": "21.44px"
+  },
+  {
+   "ok": true,
+   "name": "375px 페이지 오류 0",
+   "detail": ""
+  },
+  {
+   "ok": true,
+   "name": "콘솔 오류 0",
+   "detail": ""
+  }
+ ]
+}
