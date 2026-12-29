@@ -15,6 +15,7 @@
 | 저장소 표준 lint | `repo_standard.py lint --project . --json .verify/lint.json --md .verify/lint.md` | RS-1~RS-10 100.0 |
 | verify 레시피 실행 | `repo_standard.py run --project . --out .verify` | PASS |
 | 라이브 | `curl -s -o /dev/null -w "%{http_code}" https://changgi.github.io/malro-sincheongseo/` | 200 |
+| GitHub Actions CI | `.github/workflows/ci.yml` (push main) | **success** (run 52474070691) |
 
 ## 2. 실측 숫자 (reports/benchmark.json)
 
