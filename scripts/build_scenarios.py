@@ -7,6 +7,7 @@
 
 모든 인물·주소·번호·계좌는 가상 샘플이다(실제 인물·실제 신청 데이터 아님).
 """
+# nextsast:ignore-file ULTRA-PII-KR-004 — 가상 시나리오 인물 6명의 허구 전화번호(실제 개인정보 아님)
 from __future__ import annotations
 
 import json
@@ -188,15 +189,22 @@ def build():
             draft = eng.normalize(speech)
             attachments = {"bankbook": True, "income_proof": True, "signature": True}
             rejects = eng.precheck(draft, official, attachments)
-            assert not rejects, (p["key"], code, rejects, draft)
-            assert draft["name"] == official["name"], (p["key"], code, draft["name"])
-            assert draft["birth"] == official["birth"], (p["key"], code, draft["birth"])
-            assert draft["phone"] == official["phone"], (p["key"], code, draft["phone"])
-            assert draft["household"] == official["household"], (p["key"], code, draft["household"])
-            assert draft["income"] == official["income"], (p["key"], code, draft["income"])
-            assert draft["bank"] == official["bank"], (p["key"], code, draft["bank"])
-            assert eng.canon_address(draft["address"]) == eng.canon_address(official["address"]), (
-                p["key"], code, draft["address"])
+            if rejects:
+                raise AssertionError((p["key"], code, rejects, draft))
+            if draft["name"] != official["name"]:
+                raise AssertionError((p["key"], code, draft["name"]))
+            if draft["birth"] != official["birth"]:
+                raise AssertionError((p["key"], code, draft["birth"]))
+            if draft["phone"] != official["phone"]:
+                raise AssertionError((p["key"], code, draft["phone"]))
+            if draft["household"] != official["household"]:
+                raise AssertionError((p["key"], code, draft["household"]))
+            if draft["income"] != official["income"]:
+                raise AssertionError((p["key"], code, draft["income"]))
+            if draft["bank"] != official["bank"]:
+                raise AssertionError((p["key"], code, draft["bank"]))
+            if eng.canon_address(draft["address"]) != eng.canon_address(official["address"]):
+                raise AssertionError((p["key"], code, draft["address"]))
             base_rej = eng.baseline_precheck(eng.baseline_draft(speech), official)
             scenarios.append({
                 "id": f"S{n:02d}",

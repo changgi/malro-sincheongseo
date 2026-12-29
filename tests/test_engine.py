@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """tests/test_engine.py — 규칙 엔진 단위 시험 (python3 -m unittest)."""
+# nextsast:ignore-file ULTRA-PII-KR-004 — 가상 시나리오의 허구 전화번호 표본(실제 개인정보 아님)
 from __future__ import annotations
 
 import json

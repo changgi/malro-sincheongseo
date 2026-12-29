@@ -49,7 +49,7 @@
     signature_missing: "서명(도장)을 받았는지 확인하세요.",
     income_proof_missing: "소득 증빙(수급자 확인서·거래내역)을 챙겼는지 물어보세요.",
     household_missing: "같이 사는 가족을 물어보세요(혼자/배우자/자녀 등).",
-    phone_invalid: "연락처를 010-0000-0000 꼴로 읽어 주세요.",
+    phone_invalid: "연락처를 010-0000-0000 꼴로 읽어 주세요.",  // nextsast:ignore ULTRA-PII-KR-004 — 안내 문구 자리표시자(실제 전화번호 아님)
   };
 
   function koToInt(s) {

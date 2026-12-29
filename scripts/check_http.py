@@ -10,6 +10,7 @@ from __future__ import annotations
 import json
 import sys
 import urllib.request
+from urllib.parse import urlparse
 
 
 def main() -> int:
@@ -17,14 +18,19 @@ def main() -> int:
         print("usage: check_http.py <url> <200|count> [n]")
         return 2
     url, mode = sys.argv[1], sys.argv[2]
+    if urlparse(url).scheme not in ("http", "https"):
+        print("only http(s) URLs are allowed")
+        return 2
     if mode == "200":
-        with urllib.request.urlopen(url, timeout=5) as r:
+        # http(s) 스킴을 위에서 확인한 공개 URL 상태 점검 전용 — bandit B310(스킴 미검증) 오탐 근거
+        with urllib.request.urlopen(url, timeout=5) as r:  # nosec B310
             code = r.status
         print(f"HTTP {code}")
         return 0 if code == 200 else 1
     if mode == "count":
         want = int(sys.argv[3])
-        with urllib.request.urlopen(url, timeout=5) as r:
+        # http(s) 스킴을 위에서 확인한 공개 URL 상태 점검 전용 — bandit B310(스킴 미검증) 오탐 근거
+        with urllib.request.urlopen(url, timeout=5) as r:  # nosec B310
             data = json.loads(r.read().decode("utf-8"))
         got = data["meta"]["count"]
         print(f"count {got}")

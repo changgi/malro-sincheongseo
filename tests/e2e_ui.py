@@ -92,7 +92,7 @@ def main() -> int:
         passes = page.locator("#precheck-list li.pass").count()
         note(passes == 7, "점검 7개 통과", str(passes))
         sheet_bank = page.locator("#sheet-fields").inner_text()
-        note("NH농협은행 352158274901" in sheet_bank and "010-2547-1836" in sheet_bank, "초안에 정규화 값", "통장·연락처")
+        note("NH농협은행 352158274901" in sheet_bank and "010-2547-1836" in sheet_bank, "초안에 정규화 값", "통장·연락처")  # nextsast:ignore ULTRA-PII-KR-004 — 가상 시나리오 S01의 허구 번호(실제 개인정보 아님)
         if shots:
             page.screenshot(path=str(shots / "01-desktop-hero.png"))
             page.locator("#draft-result").scroll_into_view_if_needed()
