@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "_note": "게이트 결함 주입 자기시험 스펙 — malro-sincheongseo. '결함이 있을 때 빨강 / 없을 때 초록'을 한 쌍으로 둔다. 실행: python3 scripts/gate_selftest.py (scripts/ 기준 ../ 가 저장소 뿌리). 게이트는 규칙 엔진 단위 시험(tests/test_engine.py, scripts/engine_py.py — 반려 사유 7종 사전 점검).",
+  "root": "..",
+  "timeout": 120,
+  "cases": [
+    {
+      "id": "clean-tests",
+      "why": "망가뜨리지 않은 상태에서 엔진 단위 시험 15개가 초록인가",
+      "mutations": [],
+      "gate": "{py} -m unittest discover -s tests -p \"test_*.py\"",
+      "expect": {
+        "exit": "zero"
+      }
+    },
+    {
+      "id": "signature-check-removed",
+      "why": "서명 첨부 확인을 빼면(반려 사유 7종 중 signature_missing 미탐) 단위 시험이 0이 아닌 코드로 멈추는가",
+      "mutations": [
+        {
+          "file": "scripts/engine_py.py",
+          "find": "    if not attachments.get(\"signature\"):\n        codes.append(\"signature_missing\")",
+          "replace": "    if False:\n        codes.append(\"signature_missing\")"
+        }
+      ],
+      "gate": "{py} -m unittest discover -s tests -p \"test_*.py\"",
+      "expect": {
+        "exit": "nonzero"
+      }
+    },
+    {
+      "id": "address-mismatch-check-removed",
+      "why": "주소 대조를 빼면(신청서 주소와 공식 주소 불일치 미탐) 단위 시험이 멈추는가",
+      "mutations": [
+        {
+          "file": "scripts/engine_py.py",
+          "find": "    if not draft.get(\"address\") or canon_address(draft[\"address\"]) != canon_address(official.get(\"address\", \"\")):\n        codes.append(\"address_mismatch\")",
+          "replace": "    if False:\n        codes.append(\"address_mismatch\")"
+        }
+      ],
+      "gate": "{py} -m unittest discover -s tests -p \"test_*.py\"",
+      "expect": {
+        "exit": "nonzero"
+      }
+    },
+    {
+      "id": "phone-format-check-removed",
+      "why": "전화번호 형식 검사를 빼면(반려 사유 7종 하나가 사라짐) 단위 시험이 멈추는가",
+      "mutations": [
+        {
+          "file": "scripts/engine_py.py",
+          "find": "    if not re.fullmatch(r\"01[016789]-\\d{3,4}-\\d{4}\", draft.get(\"phone\", \"\") or \"\"):",
+          "replace": "    if False:",
+          "count": 1
+        }
+      ],
+      "gate": "{py} -m unittest discover -s tests -p \"test_*.py\"",
+      "expect": {
+        "exit": "nonzero"
+      }
+    }
+  ]
+}
